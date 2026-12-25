@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ar-a2-day11-s01",
+   "en": "مُنْذُ شَهْرٍ وَنَحْنُ نَسْمَعُ ضَجِيجًا مِنَ الشَّقَّةِ العُلْيَا.",
+   "ar": "For a month we have been hearing noise from the flat above.",
+   "bytes": 39981
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ar-a2-day11-s02",
+   "en": "فِي البِدَايَةِ تَكَلَّمْتُ مَعَ الجَارِ بِلُطْفٍ.",
+   "ar": "At first I spoke with the neighbour politely.",
+   "bytes": 24429
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ar-a2-day11-s03",
+   "en": "قَالَ إِنَّهُ سَيُحَاوِلُ تَقْلِيلَ الضَّجِيجِ بَعْدَ العَاشِرَةِ.",
+   "ar": "He said he would try to reduce the noise after ten.",
+   "bytes": 31341
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ar-a2-day11-s04",
+   "en": "لَمْ يَتَغَيَّرْ شَيْءٌ، فَكَتَبْتُ شَكْوَى إِلَى إِدَارَةِ العِمَارَةِ.",
+   "ar": "Nothing changed, so I wrote a complaint to the building management.",
+   "bytes": 36525
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ar-a2-day11-s05",
+   "en": "جَاءَ المُوَظَّفُ وَتَحَدَّثَ مَعَ الجَارِ وَمَعِي.",
+   "ar": "The official came and spoke with the neighbour and with me.",
+   "bytes": 34029
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ar-a2-day11-s06",
+   "en": "اِتَّفَقْنَا عَلَى أَنْ يَنْتَهِيَ الضَّجِيجُ بَعْدَ الحَادِيَةَ عَشْرَةَ.",
+   "ar": "We agreed that the noise would end after eleven.",
+   "bytes": 28845
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ar-a2-day11-s07",
+   "en": "الأُسْبُوعُ القَادِمُ كَانَ أَهْدَأَ بِكَثِيرٍ.",
+   "ar": "The following week was much quieter.",
+   "bytes": 28269
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ar-a2-day11-s08",
+   "en": "تَعَلَّمْتُ أَنَّ الحِوَارَ الهَادِئَ يَحُلُّ أَكْثَرَ مِنَ الغَضَبِ.",
+   "ar": "I learned that calm dialogue solves more than anger.",
+   "bytes": 36141
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ar-a2-day11-s09",
+   "en": "لَوْ لَمْ يَتَغَيَّرْ شَيْءٌ لَكُنْتُ غَيَّرْتُ الشَّقَّةَ.",
+   "ar": "If nothing had changed I would have moved flat.",
+   "bytes": 32301
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ar-a2-day11-s10",
+   "en": "الجِيرَانُ الجَيِّدُونَ نِعْمَةٌ لَا يُقَدِّرُهَا كَثِيرُونَ.",
+   "ar": "Good neighbours are a blessing many do not appreciate.",
+   "bytes": 39021
+  }
+ ]
+}

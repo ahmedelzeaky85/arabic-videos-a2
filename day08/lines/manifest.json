@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ar-a2-day08-s01",
+   "en": "سَيَكُونُ الجَوُّ غَدًا أَبْرَدَ مِنَ اليَوْمِ.",
+   "ar": "Tomorrow the weather will be cooler than today.",
+   "bytes": 27885
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ar-a2-day08-s02",
+   "en": "إِذَا أَمْطَرَتْ سَنَبْقَى فِي البَيْتِ وَنُشَاهِدُ فِيلْمًا.",
+   "ar": "If it rains we will stay at home and watch a film.",
+   "bytes": 30189
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ar-a2-day08-s03",
+   "en": "أَتَوَقَّعُ أَنْ نَخْرُجَ بَعْدَ الظُّهْرِ إِذَا كَانَ الجَوُّ لَطِيفًا.",
+   "ar": "I expect we will go out after noon if the weather is pleasant.",
+   "bytes": 32109
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ar-a2-day08-s04",
+   "en": "فِي الشِّتَاءِ يُصْبِحُ النَّهَارُ أَقْصَرَ وَاللَّيْلُ أَطْوَلَ.",
+   "ar": "In winter the day becomes shorter and the night longer.",
+   "bytes": 35565
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ar-a2-day08-s05",
+   "en": "مَا هِيَ خُطَّتُكَ لِلْعُطْلَةِ القَادِمَةِ؟",
+   "ar": "What is your plan for the coming holiday?",
+   "bytes": 23469
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ar-a2-day08-s06",
+   "en": "أَنْوِي أَنْ أَزُورَ أُسْرَتِي فِي الصَّعِيدِ.",
+   "ar": "I intend to visit my family in Upper Egypt.",
+   "bytes": 28461
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ar-a2-day08-s07",
+   "en": "إِذَا سَافَرْنَا بِالسَّيَّارَةِ سَنَتَوَقَّفُ فِي الطَّرِيقِ مَرَّتَيْنِ.",
+   "ar": "If we travel by car we will stop on the way twice.",
+   "bytes": 34605
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ar-a2-day08-s08",
+   "en": "الرِّيحُ قَوِيَّةٌ اليَوْمَ، فَلَا نَسْتَطِيعُ الجُلُوسَ خَارِجًا.",
+   "ar": "The wind is strong today, so we cannot sit outside.",
+   "bytes": 33645
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ar-a2-day08-s09",
+   "en": "الحَرَارَةُ سَتَنْخَفِضُ فِي اللَّيْلِ إِلَى عَشْرِ دَرَجَاتٍ.",
+   "ar": "The temperature will drop at night to ten degrees.",
+   "bytes": 36141
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ar-a2-day08-s10",
+   "en": "خُطَّتُنَا تَعْتَمِدُ عَلَى الطَّقْسِ، لِذَلِكَ نَنْظُرُ إِلَى النَّشْرَةِ صَبَاحًا.",
+   "ar": "Our plan depends on the weather, so we look at the forecast in the morning.",
+   "bytes": 42669
+  }
+ ]
+}

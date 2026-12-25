@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 30,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "ar-a2-day30-s01",
+   "en": "أَنَا أَحْمَد، أَعْمَلُ فِي شَرِكَةٍ وَأَتَعَلَّمُ العَرَبِيَّةَ مُنْذُ سَنَةٍ.",
+   "ar": "I am Ahmed; I work at a company and have been learning Arabic for a year.",
+   "bytes": 48429
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "ar-a2-day30-s02",
+   "en": "كُنْتُ أُحِبُّ اللُّغَةَ مِنْ صِغَرِي وَلَكِنِّي بَدَأْتُ بِالْجِدِّ هَذَا العَامَ.",
+   "ar": "I have loved the language since childhood but I started seriously this year.",
+   "bytes": 47469
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "ar-a2-day30-s03",
+   "en": "أَسْتَيْقِظُ مُبَكِّرًا وَأُرَاجِعُ عَشْرَ جُمَلٍ قَبْلَ الفُطُورِ.",
+   "ar": "I wake early and review ten sentences before breakfast.",
+   "bytes": 37101
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "ar-a2-day30-s04",
+   "en": "فِي المَسَاءِ أُسَجِّلُ صَوْتِي وَأُصَحِّحُ أَخْطَائِي.",
+   "ar": "In the evening I record my voice and correct my mistakes.",
+   "bytes": 33069
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "ar-a2-day30-s05",
+   "en": "أَذْهَبُ إِلَى العَمَلِ بِالمَتْرُو وَأَقْرَأُ فِي الطَّرِيقِ.",
+   "ar": "I go to work by metro and read on the way.",
+   "bytes": 31341
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "ar-a2-day30-s06",
+   "en": "فِي نِهَايَةِ الأُسْبُوعِ أَخْرُجُ مَعَ أَصْدِقَائِي إِلَى المَقْهَى أَوِ الحَدِيقَةِ.",
+   "ar": "At the weekend I go out with my friends to the cafe or the garden.",
+   "bytes": 45165
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "ar-a2-day30-s07",
+   "en": "زُرْتُ الإِسْكَنْدَرِيَّةَ الشَّهْرَ المَاضِيَ وَتَكَلَّمْتُ بِالعَرَبِيَّةِ مَعَ النَّاسِ.",
+   "ar": "I visited Alexandria last month and spoke Arabic with people.",
+   "bytes": 43245
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "ar-a2-day30-s08",
+   "en": "أَخْطَأْتُ كَثِيرًا وَلَكِنَّ النَّاسَ كَانُوا لُطَفَاءَ.",
+   "ar": "I made many mistakes but people were kind.",
+   "bytes": 34029
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "ar-a2-day30-s09",
+   "en": "تَعَلَّمْتُ أَنَّ الخَوْفَ مِنَ الخَطَأِ يُوقِفُ التَّقَدُّمَ.",
+   "ar": "I learned that fear of mistakes stops progress.",
+   "bytes": 38061
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "ar-a2-day30-s10",
+   "en": "سَأُتَابِعُ حَتَّى أَتَكَلَّمَ بِطَلَاقَةٍ، إِنْ شَاءَ اللهُ.",
+   "ar": "I will continue until I speak fluently, God willing.",
+   "bytes": 35565
+  }
+ ]
+}

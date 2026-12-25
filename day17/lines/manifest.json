@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "ar-a2-day17-s01",
+   "en": "كُنْتُ أَشْعُرُ بِأَلَمٍ فِي رَأْسِي مُنْذُ ثَلَاثَةِ أَيَّامٍ.",
+   "ar": "I had been feeling a pain in my head for three days.",
+   "bytes": 34605
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "ar-a2-day17-s02",
+   "en": "فِي البِدَايَةِ ظَنَنْتُ أَنَّهُ إِرْهَاقٌ بَسِيطٌ.",
+   "ar": "At first I thought it was simple exhaustion.",
+   "bytes": 27309
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "ar-a2-day17-s03",
+   "en": "لَمَّا اِسْتَمَرَّ الأَلَمُ، ذَهَبْتُ إِلَى العِيَادَةِ.",
+   "ar": "When the pain continued, I went to the clinic.",
+   "bytes": 31725
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "ar-a2-day17-s04",
+   "en": "سَأَلَنِي الطَّبِيبُ عَنْ نَوْمِي وَطَعَامِي وَعَمَلِي.",
+   "ar": "The doctor asked me about my sleep, my food and my work.",
+   "bytes": 32301
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "ar-a2-day17-s05",
+   "en": "قَالَ إِنَّ ضَغْطَ العَمَلِ سَبَبٌ مُحْتَمَلٌ.",
+   "ar": "He said work pressure is a possible cause.",
+   "bytes": 28845
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "ar-a2-day17-s06",
+   "en": "كَتَبَ لِي دَوَاءً خَفِيفًا وَنَصَحَنِي بِالرَّاحَةِ.",
+   "ar": "He prescribed mild medicine and advised me to rest.",
+   "bytes": 31341
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "ar-a2-day17-s07",
+   "en": "طَلَبَ مِنِّي العَوْدَةَ بَعْدَ أُسْبُوعٍ إِذَا لَمْ أَتَحَسَّنْ.",
+   "ar": "He asked me to come back after a week if I did not improve.",
+   "bytes": 31341
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "ar-a2-day17-s08",
+   "en": "بَعْدَ أَرْبَعَةِ أَيَّامٍ شَعَرْتُ بِتَحَسُّنٍ وَاضِحٍ.",
+   "ar": "After four days I felt a clear improvement.",
+   "bytes": 40749
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "ar-a2-day17-s09",
+   "en": "تَعَلَّمْتُ أَنْ أُخَفِّفَ العَمَلَ قَبْلَ أَنْ يُخَفِّفَنِي.",
+   "ar": "I learned to lighten the work before it lightens me.",
+   "bytes": 31341
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "ar-a2-day17-s10",
+   "en": "لَا تَنْتَظِرْ حَتَّى يَصِيرَ الأَلَمُ شَدِيدًا.",
+   "ar": "Do not wait until the pain becomes severe.",
+   "bytes": 25965
+  }
+ ]
+}

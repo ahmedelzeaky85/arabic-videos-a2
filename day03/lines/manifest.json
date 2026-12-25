@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "ar-a2-day03-s01",
+   "en": "فِي الصَّيْفِ سَافَرْتُ إِلَى الإِسْكَنْدَرِيَّةِ مَعَ أُسْرَتِي.",
+   "ar": "In the summer I travelled to Alexandria with my family.",
+   "bytes": 30189
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "ar-a2-day03-s02",
+   "en": "سَافَرْنَا بِالقِطَارِ لِأَنَّهُ أَرْخَصُ مِنَ الطَّائِرَةِ.",
+   "ar": "We travelled by train because it is cheaper than the plane.",
+   "bytes": 33069
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "ar-a2-day03-s03",
+   "en": "وَصَلْنَا فِي الصَّبَاحِ وَذَهَبْنَا إِلَى الفُنْدُقِ مُبَاشَرَةً.",
+   "ar": "We arrived in the morning and went to the hotel directly.",
+   "bytes": 35949
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "ar-a2-day03-s04",
+   "en": "كَانَ الفُنْدُقُ قَرِيبًا مِنَ البَحْرِ وَغُرْفَتُنَا مُطِلَّةٌ عَلَيْهِ.",
+   "ar": "The hotel was close to the sea and our room overlooked it.",
+   "bytes": 40365
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "ar-a2-day03-s05",
+   "en": "فِي اليَوْمِ الأَوَّلِ سِرْنَا عَلَى الكُورْنِيشِ حَتَّى المَسَاءِ.",
+   "ar": "On the first day we walked on the corniche until evening.",
+   "bytes": 36525
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "ar-a2-day03-s06",
+   "en": "أَكَلْنَا سَمَكًا طَازَجًا فِي مَطْعَمٍ صَغِيرٍ بِجَانِبِ المِينَاءِ.",
+   "ar": "We ate fresh fish in a small restaurant beside the port.",
+   "bytes": 41709
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "ar-a2-day03-s07",
+   "en": "لَمْ نَسْتَطِعِ السِّبَاحَةَ لِأَنَّ المَاءَ كَانَ بَارِدًا.",
+   "ar": "We could not swim because the water was cold.",
+   "bytes": 39021
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "ar-a2-day03-s08",
+   "en": "صَوَّرْتُ كَثِيرًا مِنَ الصُّوَرِ لِأَصْدِقَائِي.",
+   "ar": "I took many pictures for my friends.",
+   "bytes": 26349
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "ar-a2-day03-s09",
+   "en": "فِي اليَوْمِ الأَخِيرِ اشْتَرَيْتُ هَدَايَا لِعَائِلَتِي.",
+   "ar": "On the last day I bought gifts for my family.",
+   "bytes": 33069
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "ar-a2-day03-s10",
+   "en": "عُدْنَا إِلَى القَاهِرَةِ مُتْعَبِينَ وَلَكِنَّنَا كُنَّا سُعَدَاءَ.",
+   "ar": "We returned to Cairo tired but we were happy.",
+   "bytes": 52269
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ar-a2-day29-s01",
+   "en": "اِتَّصَلَ بِي زَبُونٌ غَاضِبٌ لِأَنَّ طَلَبَهُ وَصَلَ نَاقِصًا.",
+   "ar": "An angry customer called me because his order arrived incomplete.",
+   "bytes": 31341
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ar-a2-day29-s02",
+   "en": "اِسْتَمَعْتُ إِلَيْهِ حَتَّى النِّهَايَةِ دُونَ أَنْ أُقَاطِعَهُ.",
+   "ar": "I listened to him to the end without interrupting.",
+   "bytes": 34605
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ar-a2-day29-s03",
+   "en": "اِعْتَذَرْتُ عَنِ الخَطَأِ وَطَلَبْتُ رَقْمَ الطَّلَبِيَّةِ.",
+   "ar": "I apologised for the error and asked for the order number.",
+   "bytes": 29229
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ar-a2-day29-s04",
+   "en": "رَاجَعْتُ الطَّلَبَ فَوَجَدْتُ أَنَّ صِنْفَيْنِ نَاقِصَانِ.",
+   "ar": "I checked the order and found that two items were missing.",
+   "bytes": 31149
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ar-a2-day29-s05",
+   "en": "أَخْبَرْتُهُ أَنَّنَا سَنُرْسِلُ النَّاقِصَ فِي نَفْسِ اليَوْمِ.",
+   "ar": "I told him we would send the missing items the same day.",
+   "bytes": 29805
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ar-a2-day29-s06",
+   "en": "طَلَبْتُ مِنْهُ التَّأْكِيدَ عِنْدَ الوُصُولِ.",
+   "ar": "I asked him to confirm on arrival.",
+   "bytes": 23085
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ar-a2-day29-s07",
+   "en": "فِي المَسَاءِ اِتَّصَلَ بِيَ لِيَشْكُرَنِي عَلَى سُرْعَةِ الحَلِّ.",
+   "ar": "In the evening he called to thank me for the quick solution.",
+   "bytes": 32109
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ar-a2-day29-s08",
+   "en": "كَتَبْتُ المُشْكِلَةَ وَالحَلَّ فِي تَقْرِيرٍ قَصِيرٍ.",
+   "ar": "I wrote the problem and the solution in a short report.",
+   "bytes": 32301
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ar-a2-day29-s09",
+   "en": "قَالَ مُدِيرِي إِنَّ الأُسْلُوبَ كَانَ صَحِيحًا.",
+   "ar": "My manager said the approach was right.",
+   "bytes": 27885
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ar-a2-day29-s10",
+   "en": "أَصْعَبُ شَيْءٍ فِي العَمَلِ هُوَ أَنْ تَبْقَى هَادِئًا.",
+   "ar": "The hardest thing at work is to stay calm.",
+   "bytes": 35181
+  }
+ ]
+}

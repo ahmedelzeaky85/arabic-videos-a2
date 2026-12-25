@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ar-a2-day04-s01",
+   "en": "عَلَيَّ أَنْ أَنَامَ مُبَكِّرًا كُلَّ لَيْلَةٍ.",
+   "ar": "I have to sleep early every night.",
+   "bytes": 29805
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ar-a2-day04-s02",
+   "en": "لَا يَجِبُ أَنْ تَأْكُلَ كَثِيرًا مِنَ السُّكَّرِ.",
+   "ar": "You should not eat a lot of sugar.",
+   "bytes": 25389
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ar-a2-day04-s03",
+   "en": "مِنَ الأَفْضَلِ أَنْ تَمْشِيَ نِصْفَ سَاعَةٍ يَوْمِيًّا.",
+   "ar": "It is better to walk half an hour every day.",
+   "bytes": 34029
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ar-a2-day04-s04",
+   "en": "كُنْتُ أُدَخِّنُ فِي المَاضِي وَلَكِنِّي تَوَقَّفْتُ مُنْذُ سَنَةٍ.",
+   "ar": "I used to smoke in the past but I stopped a year ago.",
+   "bytes": 36525
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ar-a2-day04-s05",
+   "en": "أَشْعُرُ بِتَحَسُّنٍ بَعْدَ أَنْ بَدَأْتُ الرِّيَاضَةَ.",
+   "ar": "I feel better after I started exercising.",
+   "bytes": 28269
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ar-a2-day04-s06",
+   "en": "إِذَا لَمْ تَنَمْ جَيِّدًا سَتَشْعُرُ بِالتَّعَبِ طُولَ اليَوْمِ.",
+   "ar": "If you do not sleep well you will feel tired all day.",
+   "bytes": 34605
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ar-a2-day04-s07",
+   "en": "نَصِيحَتِي أَنْ تَشْرَبَ مَاءً أَكْثَرَ فِي الصَّيْفِ.",
+   "ar": "My advice is to drink more water in the summer.",
+   "bytes": 32301
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ar-a2-day04-s08",
+   "en": "زُرْتُ الطَّبِيبَ لِأَنَّنِي كُنْتُ أَشْعُرُ بِأَلَمٍ فِي ظَهْرِي.",
+   "ar": "I visited the doctor because I was feeling pain in my back.",
+   "bytes": 33261
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ar-a2-day04-s09",
+   "en": "قَالَ لِي إِنَّ الحَالَةَ بَسِيطَةٌ وَلَا تَحْتَاجُ إِلَى دَوَاءٍ.",
+   "ar": "He told me the case is simple and does not need medicine.",
+   "bytes": 37101
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ar-a2-day04-s10",
+   "en": "بَعْدَ أُسْبُوعٍ عُدْتُ إِلَى العَمَلِ وَأَنَا بِخَيْرٍ.",
+   "ar": "After a week I returned to work and I was fine.",
+   "bytes": 36525
+  }
+ ]
+}

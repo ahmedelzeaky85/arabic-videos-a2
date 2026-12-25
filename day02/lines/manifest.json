@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "ar-a2-day02-s01",
+   "en": "الحَيُّ الَّذِي أَسْكُنُ فِيهِ هَادِئٌ وَنَظِيفٌ.",
+   "ar": "The neighbourhood I live in is quiet and clean.",
+   "bytes": 34029
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "ar-a2-day02-s02",
+   "en": "أَمَامَ بَيْتِي حَدِيقَةٌ صَغِيرَةٌ فِيهَا أَشْجَارٌ قَدِيمَةٌ.",
+   "ar": "In front of my house is a small garden with old trees.",
+   "bytes": 44781
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "ar-a2-day02-s03",
+   "en": "المَسْجِدُ القَدِيمُ يَقَعُ فِي وَسَطِ المَدِينَةِ.",
+   "ar": "The old mosque is located in the centre of the city.",
+   "bytes": 29805
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "ar-a2-day02-s04",
+   "en": "الشَّارِعُ مُزْدَحِمٌ فِي الصَّبَاحِ وَلَكِنَّهُ هَادِئٌ فِي المَسَاءِ.",
+   "ar": "The street is crowded in the morning but quiet in the evening.",
+   "bytes": 36525
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "ar-a2-day02-s05",
+   "en": "هَذَا المَطْعَمُ أَشْهَرُ مِنْ ذَاكَ.",
+   "ar": "This restaurant is more famous than that one.",
+   "bytes": 24621
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "ar-a2-day02-s06",
+   "en": "الغُرْفَةُ الَّتِي أُحِبُّهَا فِي بَيْتِنَا هِيَ غُرْفَةُ الجُلُوسِ.",
+   "ar": "The room I like in our house is the living room.",
+   "bytes": 36141
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "ar-a2-day02-s07",
+   "en": "بِنَايَةُ الشَّرِكَةِ طَوِيلَةٌ وَبَيْضَاءُ.",
+   "ar": "The company building is tall and white.",
+   "bytes": 29805
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "ar-a2-day02-s08",
+   "en": "خَلْفَ السُّوقِ مَحَطَّةُ المَتْرُو.",
+   "ar": "Behind the market is the metro station.",
+   "bytes": 23661
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "ar-a2-day02-s09",
+   "en": "المَدِينَةُ الَّتِي زُرْتُهَا السَّنَةَ المَاضِيَةَ كَانَتْ جَمِيلَةً جِدًّا.",
+   "ar": "The city I visited last year was very beautiful.",
+   "bytes": 40941
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "ar-a2-day02-s10",
+   "en": "أُفَضِّلُ الأَمَاكِنَ الهَادِئَةَ عَلَى الأَمَاكِنِ المُزْدَحِمَةِ.",
+   "ar": "I prefer quiet places to crowded ones.",
+   "bytes": 32301
+  }
+ ]
+}

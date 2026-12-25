@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ar-a2-day14-s01",
+   "en": "تَعَرَّفْتُ عَلَى أَحْمَدَ فِي أَوَّلِ يَوْمٍ فِي الجَامِعَةِ.",
+   "ar": "I met Ahmed on the first day at university.",
+   "bytes": 30381
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ar-a2-day14-s02",
+   "en": "كُنَّا نَجْلِسُ فِي المَكْتَبَةِ سَاعَاتٍ وَنَتَحَدَّثُ عَنْ كُلِّ شَيْءٍ.",
+   "ar": "We used to sit in the library for hours and talk about everything.",
+   "bytes": 43245
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ar-a2-day14-s03",
+   "en": "بَعْدَ التَّخَرُّجِ افْتَرَقَتْ طُرُقُنَا وَسَافَرَ إِلَى الإِمَارَاتِ.",
+   "ar": "After graduation our paths parted and he travelled to the Emirates.",
+   "bytes": 35949
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ar-a2-day14-s04",
+   "en": "لَمْ نَنْقَطِعْ: كُنَّا نَتَكَلَّمُ كُلَّ شَهْرٍ تَقْرِيبًا.",
+   "ar": "We did not lose touch: we used to talk almost every month.",
+   "bytes": 30765
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ar-a2-day14-s05",
+   "en": "قَبْلَ سَنَتَيْنِ عَادَ إِلَى القَاهِرَةِ وَالْتَقَيْنَا فِي المَقْهَى نَفْسِهِ.",
+   "ar": "Two years ago he returned to Cairo and we met at the same cafe.",
+   "bytes": 44781
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ar-a2-day14-s06",
+   "en": "تَذَكَّرْنَا أَيَّامَ الجَامِعَةِ وَضَحِكْنَا كَثِيرًا.",
+   "ar": "We remembered the university days and laughed a lot.",
+   "bytes": 36141
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ar-a2-day14-s07",
+   "en": "قَالَ إِنَّهُ لَمْ يَنْسَ أَيَّامَنَا وَلَا كُتُبَنَا القَدِيمَةَ.",
+   "ar": "He said he had not forgotten our days or our old books.",
+   "bytes": 34221
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ar-a2-day14-s08",
+   "en": "مَا زِلْنَا أَصْدِقَاءَ رَغْمَ البُعْدِ وَالِانْشِغَالِ.",
+   "ar": "We are still friends despite distance and busy lives.",
+   "bytes": 33645
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ar-a2-day14-s09",
+   "en": "الصَّدِيقُ الحَقِيقِيُّ هُوَ مَنْ يَبْقَى مَعَكَ فِي الوَقْتِ الصَّعْبِ.",
+   "ar": "A true friend is the one who stays with you in hard times.",
+   "bytes": 34989
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ar-a2-day14-s10",
+   "en": "كُلَّمَا رَأَيْتُ صُورَةً قَدِيمَةً تَذَكَّرْتُ تِلْكَ الأَيَّامَ.",
+   "ar": "Whenever I see an old photo I remember those days.",
+   "bytes": 39789
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ar-a2-day05-s01",
+   "en": "رَأَيْتُ مِعْطَفًا فِي السُّوقِ وَلَكِنَّ سِعْرَهُ كَانَ مُرْتَفِعًا.",
+   "ar": "I saw a coat in the market but its price was high.",
+   "bytes": 46125
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ar-a2-day05-s02",
+   "en": "قُلْتُ لِلْبَائِعِ إِنَّنِي أُرِيدُ سِعْرًا أَقَلَّ.",
+   "ar": "I told the seller that I want a lower price.",
+   "bytes": 28269
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ar-a2-day05-s03",
+   "en": "قَالَ إِنَّهُ لَا يَسْتَطِيعُ أَنْ يَبِيعَ بِأَقَلَّ مِنْ مِئَةٍ.",
+   "ar": "He said he cannot sell for less than a hundred.",
+   "bytes": 33261
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ar-a2-day05-s04",
+   "en": "عَرَضْتُ عَلَيْهِ ثَمَانِينَ جُنَيْهًا وَرَفَضَ فِي البِدَايَةِ.",
+   "ar": "I offered him eighty pounds and he refused at first.",
+   "bytes": 34989
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ar-a2-day05-s05",
+   "en": "بَعْدَ حَدِيثٍ طَوِيلٍ وَافَقَ عَلَى تِسْعِينَ.",
+   "ar": "After a long talk he agreed to ninety.",
+   "bytes": 30189
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ar-a2-day05-s06",
+   "en": "اشْتَرَيْتُ المِعْطَفَ وَدَفَعْتُ بِالبِطَاقَةِ.",
+   "ar": "I bought the coat and paid by card.",
+   "bytes": 25965
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ar-a2-day05-s07",
+   "en": "أَخَذْتُ الفَاتُورَةَ لِأَنِّي قَدْ أَحْتَاجُ إِلَى تَبْدِيلِهِ.",
+   "ar": "I took the receipt because I might need to exchange it.",
+   "bytes": 34989
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ar-a2-day05-s08",
+   "en": "البَائِعُ كَانَ لَطِيفًا وَلَمْ يَتَعَصَّبْ.",
+   "ar": "The seller was kind and did not get angry.",
+   "bytes": 30765
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ar-a2-day05-s09",
+   "en": "التَّفَاوُضُ يَحْتَاجُ صَبْرًا وَلُطْفًا فِي الكَلَامِ.",
+   "ar": "Bargaining needs patience and kindness in speech.",
+   "bytes": 39981
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ar-a2-day05-s10",
+   "en": "فِي النِّهَايَةِ خَرَجْتُ رَاضِيًا بِمَا اشْتَرَيْتُ.",
+   "ar": "In the end I went out satisfied with what I bought.",
+   "bytes": 32685
+  }
+ ]
+}

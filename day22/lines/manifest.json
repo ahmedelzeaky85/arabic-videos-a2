@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ar-a2-day22-s01",
+   "en": "كَبِرْتُ فِي بَيْتٍ كَانَ فِيهِ أَرْبَعَةُ أَطْفَالٍ.",
+   "ar": "I grew up in a house with four children.",
+   "bytes": 27501
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ar-a2-day22-s02",
+   "en": "كَانَتْ أُمِّي تَقُولُ إِنَّ الصَّبْرَ نِصْفُ التَّرْبِيَةِ.",
+   "ar": "My mother used to say that patience is half of parenting.",
+   "bytes": 34989
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ar-a2-day22-s03",
+   "en": "أَبِي كَانَ يَعْمَلُ طَوِيلًا وَلَكِنَّهُ كَانَ يَجْلِسُ مَعَنَا فِي الجُمُعَةِ.",
+   "ar": "My father worked long hours but he used to sit with us on Fridays.",
+   "bytes": 41709
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ar-a2-day22-s04",
+   "en": "لَمْ يَكُنْ عِنْدَنَا كَثِيرٌ مِنَ المَالِ وَلَكِنْ لَمْ يَنْقُصْنَا شَيْءٌ.",
+   "ar": "We did not have much money but we lacked nothing.",
+   "bytes": 44781
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ar-a2-day22-s05",
+   "en": "تَعَلَّمْنَا أَنْ نُسَاعِدَ بَعْضَنَا فِي البَيْتِ.",
+   "ar": "We learned to help each other at home.",
+   "bytes": 25581
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ar-a2-day22-s06",
+   "en": "أُخْتِي الصُّغْرَى كَانَتْ تَخَافُ مِنَ الظَّلَامِ وَنَحْنُ نُطْمِئْنُهَا.",
+   "ar": "My younger sister was afraid of the dark and we used to reassure her.",
+   "bytes": 34605
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ar-a2-day22-s07",
+   "en": "الآنَ صَارُوا كِبَارًا وَلِكُلِّ وَاحِدٍ حَيَاتُهُ.",
+   "ar": "Now they have grown up and each has his own life.",
+   "bytes": 29421
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ar-a2-day22-s08",
+   "en": "مَا زِلْنَا نَجْتَمِعُ فِي رَمَضَانَ وَفِي الأَعْيَادِ.",
+   "ar": "We still gather in Ramadan and on the holidays.",
+   "bytes": 30189
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ar-a2-day22-s09",
+   "en": "التَّرْبِيَةُ لَيْسَتْ أَوَامِرَ بَلْ قُدْوَةٌ.",
+   "ar": "Upbringing is not orders but example.",
+   "bytes": 32301
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ar-a2-day22-s10",
+   "en": "أَتَمَنَّى أَنْ أُرَبِّيَ أَوْلَادِي كَمَا رَبَّانِي أَبَوَايَ.",
+   "ar": "I hope to raise my children as my parents raised me.",
+   "bytes": 33069
+  }
+ ]
+}

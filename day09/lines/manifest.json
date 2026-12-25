@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ar-a2-day09-s01",
+   "en": "وَصَلَتْنِي دَعْوَةٌ إِلَى حَفْلِ زَفَافِ ابْنَةِ عَمِّي.",
+   "ar": "I received an invitation to my cousin's wedding.",
+   "bytes": 31149
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ar-a2-day09-s02",
+   "en": "سَأَحْضُرُ مَعَ زَوْجَتِي إِذَا سَمَحَتِ الظُّرُوفُ.",
+   "ar": "I will attend with my wife if circumstances allow.",
+   "bytes": 28461
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ar-a2-day09-s03",
+   "en": "الحَفْلُ سَيَبْدَأُ فِي التَّاسِعَةِ مَسَاءً.",
+   "ar": "The party will start at nine in the evening.",
+   "bytes": 24429
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ar-a2-day09-s04",
+   "en": "أَحْتَاجُ إِلَى هَدِيَّةٍ مُنَاسِبَةٍ لِلْعَرُوسَيْنِ.",
+   "ar": "I need a suitable gift for the bride and groom.",
+   "bytes": 27501
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ar-a2-day09-s05",
+   "en": "اِعْتَذَرْتُ عَنِ الحُضُورِ لِأَنَّنِي كُنْتُ مُسَافِرًا.",
+   "ar": "I apologised for not attending because I was travelling.",
+   "bytes": 35949
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ar-a2-day09-s06",
+   "en": "أَرْسَلْتُ رِسَالَةَ تَهْنِئَةٍ بَعْدَ أَنْ عَادُوا مِنَ السَّفَرِ.",
+   "ar": "I sent a congratulation message after they returned from the trip.",
+   "bytes": 34029
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ar-a2-day09-s07",
+   "en": "فِي المُنَاسَبَاتِ نَجْتَمِعُ كُلُّنَا فِي بَيْتِ الجَدَّةِ.",
+   "ar": "On occasions we all gather at grandmother's house.",
+   "bytes": 32685
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ar-a2-day09-s08",
+   "en": "أُحْضِرُ عَادَةً صَحْنَ حَلْوِيَّاتٍ لِأَنَّهَا تُحِبُّ الحَلْوَى.",
+   "ar": "I usually bring a plate of sweets because she likes sweets.",
+   "bytes": 34605
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ar-a2-day09-s09",
+   "en": "كَانَتِ المُنَاسَبَةُ بَسِيطَةً وَلَكِنَّهَا كَانَتْ صَادِقَةً.",
+   "ar": "The occasion was simple but it was sincere.",
+   "bytes": 41325
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ar-a2-day09-s10",
+   "en": "شُكْرًا عَلَى الدَّعْوَةِ، كَانَ يَوْمًا لَا يُنْسَى.",
+   "ar": "Thank you for the invitation; it was an unforgettable day.",
+   "bytes": 27885
+  }
+ ]
+}

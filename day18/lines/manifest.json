@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 18,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ar-a2-day18-s01",
+   "en": "حَجَزْتُ غُرْفَةً فِي الفُنْدُقِ قَبْلَ شَهْرٍ بِسِعْرٍ جَيِّدٍ.",
+   "ar": "I booked a hotel room a month ago at a good price.",
+   "bytes": 35565
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ar-a2-day18-s02",
+   "en": "عِنْدَ الوُصُولِ قَالُوا إِنَّ الحَجْزَ مُلْغًى.",
+   "ar": "On arrival they said the reservation had been cancelled.",
+   "bytes": 25389
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ar-a2-day18-s03",
+   "en": "أَرَيْتُهُمُ الرِّسَالَةَ الَّتِي وَصَلَتْنِي بِالتَّأْكِيدِ.",
+   "ar": "I showed them the message I had received with the confirmation.",
+   "bytes": 30381
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ar-a2-day18-s04",
+   "en": "قَالُوا إِنَّهُ خَطَأٌ فِي النِّظَامِ وَلَيْسَ خَطَئِي.",
+   "ar": "They said it was a system error and not my mistake.",
+   "bytes": 32301
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ar-a2-day18-s05",
+   "en": "اِنْتَظَرْتُ سَاعَةً حَتَّى وَجَدُوا حَلًّا.",
+   "ar": "I waited an hour until they found a solution.",
+   "bytes": 28269
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ar-a2-day18-s06",
+   "en": "أَعْطَوْنِي غُرْفَةً أَفْضَلَ بِنَفْسِ السِّعْرِ.",
+   "ar": "They gave me a better room at the same price.",
+   "bytes": 27309
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ar-a2-day18-s07",
+   "en": "طَلَبْتُ تَأْكِيدًا مَكْتُوبًا لِلْحَجْزِ الجَدِيدِ.",
+   "ar": "I asked for written confirmation of the new booking.",
+   "bytes": 24429
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ar-a2-day18-s08",
+   "en": "صَوَّرْتُ الرِّسَالَةَ وَاحْتَفَظْتُ بِهَا فِي هَاتِفِي.",
+   "ar": "I photographed the message and kept it on my phone.",
+   "bytes": 29229
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ar-a2-day18-s09",
+   "en": "فِي السَّفَرِ احْفَظْ كُلَّ تَأْكِيدٍ حَتَّى تَنْتَهِيَ الرِّحْلَةُ.",
+   "ar": "When travelling, keep every confirmation until the trip ends.",
+   "bytes": 33645
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ar-a2-day18-s10",
+   "en": "رَغْمَ المُشْكِلَةِ كَانَتِ الرِّحْلَةُ نَاجِحَةً.",
+   "ar": "Despite the problem the trip was a success.",
+   "bytes": 28845
+  }
+ ]
+}

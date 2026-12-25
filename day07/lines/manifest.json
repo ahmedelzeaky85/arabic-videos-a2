@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "ar-a2-day07-s01",
+   "en": "حَجَزْنَا طَاوِلَةً لِأَرْبَعَةِ أَشْخَاصٍ السَّاعَةَ الثَّامِنَةَ.",
+   "ar": "We booked a table for four people at eight o'clock.",
+   "bytes": 34605
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "ar-a2-day07-s02",
+   "en": "أَعْطُونَا قَائِمَةَ الطَّعَامِ بَعْدَ خَمْسِ دَقَائِقَ.",
+   "ar": "They gave us the menu after five minutes.",
+   "bytes": 29229
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "ar-a2-day07-s03",
+   "en": "أَطْلُبُ شُورْبَةً أَوَّلًا ثُمَّ سَلَطَةً.",
+   "ar": "I will order soup first, then a salad.",
+   "bytes": 28845
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "ar-a2-day07-s04",
+   "en": "هَذَا الطَّبَقُ حَارٌّ قَلِيلًا، هَلْ يُمْكِنُ أَنْ تَجْعَلَهُ أَخَفَّ؟",
+   "ar": "This dish is a little spicy; could you make it milder?",
+   "bytes": 38061
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "ar-a2-day07-s05",
+   "en": "الطَّعَامُ كَانَ لَذِيذًا وَلَكِنَّ الخِدْمَةَ كَانَتْ بَطِيئَةً.",
+   "ar": "The food was delicious but the service was slow.",
+   "bytes": 35949
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "ar-a2-day07-s06",
+   "en": "طَلَبْنَا الحِسَابَ وَلَمْ يَأْتِ إِلَّا بَعْدَ عَشْرِ دَقَائِقَ.",
+   "ar": "We asked for the bill and it did not come for ten minutes.",
+   "bytes": 33261
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "ar-a2-day07-s07",
+   "en": "الحِسَابُ مُرْتَفِعٌ لِأَنَّنَا طَلَبْنَا مَشْرُوبَاتٍ كَثِيرَةً.",
+   "ar": "The bill is high because we ordered many drinks.",
+   "bytes": 35565
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "ar-a2-day07-s08",
+   "en": "هَلِ الخِدْمَةُ مَحْسُوبَةٌ ضِمْنَ الحِسَابِ؟",
+   "ar": "Is the service charge included in the bill?",
+   "bytes": 23085
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "ar-a2-day07-s09",
+   "en": "لَمْ يَكُنْ لَدَيْنَا نُقُودٌ، فَدَفَعْنَا بِالبِطَاقَةِ.",
+   "ar": "We did not have cash, so we paid by card.",
+   "bytes": 31725
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "ar-a2-day07-s10",
+   "en": "سَأَعُودُ إِلَى هَذَا المَطْعَمِ لِأَنَّ الطَّعَامَ يَسْتَحِقُّ.",
+   "ar": "I will come back to this restaurant because the food is worth it.",
+   "bytes": 39789
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 24,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ar-a2-day24-s01",
+   "en": "فِي مَدِينَتِي مُسْتَشْفَى جَدِيدٌ وَمَكْتَبَةٌ عَامَّةٌ.",
+   "ar": "In my city there is a new hospital and a public library.",
+   "bytes": 35565
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ar-a2-day24-s02",
+   "en": "الخِدْمَاتُ أَفْضَلُ فِي المَرْكَزِ مِنْهَا فِي الأَطْرَافِ.",
+   "ar": "Services are better in the centre than in the outskirts.",
+   "bytes": 28845
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ar-a2-day24-s03",
+   "en": "قَطَعَ المَاءُ أَمْسِ ثَلَاثَ سَاعَاتٍ.",
+   "ar": "The water was cut yesterday for three hours.",
+   "bytes": 21549
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ar-a2-day24-s04",
+   "en": "اِتَّصَلْتُ بِالشَّرِكَةِ فَقَالُوا إِنَّهُ عَمَلٌ فِي الشَّبَكَةِ.",
+   "ar": "I called the company and they said it was work on the network.",
+   "bytes": 30765
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ar-a2-day24-s05",
+   "en": "سَيُصْلِحُونَ الشَّارِعَ خِلَالَ أُسْبُوعَيْنِ.",
+   "ar": "They will repair the street within two weeks.",
+   "bytes": 25581
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ar-a2-day24-s06",
+   "en": "الحَدِيقَةُ العَامَّةُ مَكَانٌ جَيِّدٌ لِلْأَطْفَالِ.",
+   "ar": "The public garden is a good place for children.",
+   "bytes": 33645
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ar-a2-day24-s07",
+   "en": "لَمْ يَكُنْ هُنَاكَ مَوْقِفٌ لِلسَّيَّارَاتِ فَتَرَكْتُهَا بَعِيدًا.",
+   "ar": "There was no parking, so I left the car far away.",
+   "bytes": 34605
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ar-a2-day24-s08",
+   "en": "المُسْتَشْفَى يَحْتَاجُ أَطِبَّاءَ أَكْثَرَ فِي اللَّيْلِ.",
+   "ar": "The hospital needs more doctors at night.",
+   "bytes": 27501
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ar-a2-day24-s09",
+   "en": "البَلَدِيَّةُ فَتَحَتْ خَطًّا لِلشَّكَاوَى عَلَى الهَاتِفِ.",
+   "ar": "The municipality opened a phone line for complaints.",
+   "bytes": 34605
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ar-a2-day24-s10",
+   "en": "المَدِينَةُ تَتَحَسَّنُ إِذَا شَارَكَ النَّاسُ فِي القَرَارِ.",
+   "ar": "The city improves when people take part in the decision.",
+   "bytes": 34605
+  }
+ ]
+}

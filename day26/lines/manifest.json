@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ar-a2-day26-s01",
+   "en": "أُحِبُّ أَنْ أَطْبُخَ لِعَائِلَتِي فِي نِهَايَةِ الأُسْبُوعِ.",
+   "ar": "I like to cook for my family at the weekend.",
+   "bytes": 32109
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ar-a2-day26-s02",
+   "en": "أَبْدَأُ بِتَقْطِيعِ البَصَلِ وَالثُّومِ قِطَعًا صَغِيرَةً.",
+   "ar": "I start by cutting the onion and garlic into small pieces.",
+   "bytes": 32685
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ar-a2-day26-s03",
+   "en": "أَضَعُ الزَّيْتَ فِي المِقْلَاةِ حَتَّى يَسْخُنَ.",
+   "ar": "I put the oil in the pan until it heats up.",
+   "bytes": 29805
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ar-a2-day26-s04",
+   "en": "أُضِيفُ اللَّحْمَ وَأُحَرِّكُهُ عَشْرَ دَقَائِقَ.",
+   "ar": "I add the meat and stir it for ten minutes.",
+   "bytes": 32301
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ar-a2-day26-s05",
+   "en": "بَعْدَ ذَلِكَ أَضَعُ المَاءَ وَالتَّوَابِلَ وَأُغَطِّي الإِنَاءَ.",
+   "ar": "After that I add the water and the spices and cover the pot.",
+   "bytes": 42861
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ar-a2-day26-s06",
+   "en": "أُخَفِّضُ النَّارَ وَأَتْرُكُهُ يَغْلِي بِهُدُوءٍ.",
+   "ar": "I lower the heat and let it simmer gently.",
+   "bytes": 34029
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ar-a2-day26-s07",
+   "en": "أُضِيفُ المِلْحَ فِي النِّهَايَةِ حَتَّى لَا يَصِيرَ الطَّعَامُ مَالِحًا.",
+   "ar": "I add the salt at the end so the food does not become salty.",
+   "bytes": 39021
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ar-a2-day26-s08",
+   "en": "الطَّبْخَةُ تَحْتَاجُ أَرْبَعِينَ دَقِيقَةً تَقْرِيبًا.",
+   "ar": "The dish needs about forty minutes.",
+   "bytes": 32685
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ar-a2-day26-s09",
+   "en": "أُقَدِّمُ الطَّعَامَ سَاخِنًا مَعَ الأَرُزِّ وَالسَّلَطَةِ.",
+   "ar": "I serve the food hot with rice and salad.",
+   "bytes": 32109
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ar-a2-day26-s10",
+   "en": "أَوَّلُ مَرَّةٍ طَبَخْتُهَا كَانَتْ مَالِحَةً، وَالثَّانِيَةُ كَانَتْ أَفْضَلَ.",
+   "ar": "The first time I cooked it, it was salty; the second time it was better.",
+   "bytes": 36909
+  }
+ ]
+}

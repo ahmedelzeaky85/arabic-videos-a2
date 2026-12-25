@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ar-a2-day21-s01",
+   "en": "أَقْرَأُ الأَخْبَارَ صَبَاحًا لِأَعْرِفَ مَا حَدَثَ.",
+   "ar": "I read the news in the morning to know what happened.",
+   "bytes": 28269
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ar-a2-day21-s02",
+   "en": "أَمْسِ قَرَأْتُ خَبَرًا عَنْ مَشْرُوعٍ جَدِيدٍ لِلْمَتْرُو.",
+   "ar": "Yesterday I read a report about a new metro project.",
+   "bytes": 28461
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ar-a2-day21-s03",
+   "en": "قَالُوا إِنَّ الخُطَّةَ سَتَبْدَأُ السَّنَةَ القَادِمَةَ.",
+   "ar": "They said the plan would start next year.",
+   "bytes": 32685
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ar-a2-day21-s04",
+   "en": "لَا أُصَدِّقُ كُلَّ مَا يُنْشَرُ قَبْلَ أَنْ أَتَأَكَّدَ.",
+   "ar": "I do not believe everything published before I check.",
+   "bytes": 32109
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ar-a2-day21-s05",
+   "en": "أَقْرَأُ الخَبَرَ مِنْ مَصْدَرَيْنِ إِنْ كَانَ مُهِمًّا.",
+   "ar": "I read the news from two sources if it is important.",
+   "bytes": 27309
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ar-a2-day21-s06",
+   "en": "فِي الحَيِّ اِفْتَتَحُوا مَكْتَبَةً صَغِيرَةً الشَّهْرَ المَاضِيَ.",
+   "ar": "In the neighbourhood they opened a small library last month.",
+   "bytes": 32301
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ar-a2-day21-s07",
+   "en": "النَّاسُ يَشْتَكُونَ مِنْ طُولِ الِانْتِظَارِ فِي المُسْتَشْفَى.",
+   "ar": "People complain about the long wait at the hospital.",
+   "bytes": 29805
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ar-a2-day21-s08",
+   "en": "سَمِعْتُ أَنَّهُمْ سَيُوَسِّعُونَ الشَّارِعَ الرَّئِيسِيَّ.",
+   "ar": "I heard they will widen the main street.",
+   "bytes": 28845
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ar-a2-day21-s09",
+   "en": "الحَيَاةُ اليَوْمِيَّةُ أَهْدَأُ فِي الصَّبَاحِ مِنْهَا فِي المَسَاءِ.",
+   "ar": "Daily life is calmer in the morning than in the evening.",
+   "bytes": 37869
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ar-a2-day21-s10",
+   "en": "أُحِبُّ أَنْ أَعْرِفَ مَا يَحْدُثُ حَوْلِي دُونَ أَنْ أَقْلَقَ.",
+   "ar": "I like to know what happens around me without worrying.",
+   "bytes": 30765
+  }
+ ]
+}

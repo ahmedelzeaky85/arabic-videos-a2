@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 6,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ar-a2-day06-s01",
+   "en": "أَعْمَلُ فِي شَرِكَةٍ صَغِيرَةٍ مُنْذُ ثَلَاثِ سَنَوَاتٍ.",
+   "ar": "I have worked in a small company for three years.",
+   "bytes": 32301
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ar-a2-day06-s02",
+   "en": "كُلَّ صَبَاحٍ أَحْضُرُ الِاجْتِمَاعَ الأُسْبُوعِيَّ مَعَ الفَرِيقِ.",
+   "ar": "Every morning I attend the weekly meeting with the team.",
+   "bytes": 34221
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ar-a2-day06-s03",
+   "en": "أَمْسِ طَلَبَ مِنِّي المُدِيرُ تَقْرِيرًا عَنِ المَشْرُوعِ الجَدِيدِ.",
+   "ar": "Yesterday the manager asked me for a report on the new project.",
+   "bytes": 32109
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ar-a2-day06-s04",
+   "en": "كَتَبْتُ التَّقْرِيرَ فِي سَاعَتَيْنِ وَأَرْسَلْتُهُ بِالبَرِيدِ.",
+   "ar": "I wrote the report in two hours and sent it by email.",
+   "bytes": 31341
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ar-a2-day06-s05",
+   "en": "لَمْ يَكُنِ التَّقْرِيرُ كَامِلًا، فَأَضَفْتُ بَعْضَ الأَرْقَامِ.",
+   "ar": "The report was not complete, so I added some figures.",
+   "bytes": 34989
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ar-a2-day06-s06",
+   "en": "زَمِيلِي سَاعَدَنِي فِي تَرْتِيبِ الجَدْوَلِ.",
+   "ar": "My colleague helped me arrange the table.",
+   "bytes": 23469
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ar-a2-day06-s07",
+   "en": "اِنْتَهَى الِاجْتِمَاعُ مُتَأَخِّرًا عَنِ الوَقْتِ المُعْتَادِ.",
+   "ar": "The meeting ended later than usual.",
+   "bytes": 29805
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ar-a2-day06-s08",
+   "en": "بَعْدَ الِاجْتِمَاعِ شَرِبْنَا قَهْوَةً وَنَاقَشْنَا الخُطَّةَ.",
+   "ar": "After the meeting we drank coffee and discussed the plan.",
+   "bytes": 33261
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ar-a2-day06-s09",
+   "en": "أُحِبُّ عَمَلِي لِأَنَّ فِيهِ تَحَدِّيًا وَلَا يَتَكَرَّرُ كُلَّ يَوْمٍ.",
+   "ar": "I like my work because it has challenge and is not the same every day.",
+   "bytes": 39405
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ar-a2-day06-s10",
+   "en": "غَدًا سَأَبْدَأُ مَهَمَّةً جَدِيدَةً مَعَ فَرِيقٍ آخَرَ.",
+   "ar": "Tomorrow I will start a new task with another team.",
+   "bytes": 32301
+  }
+ ]
+}

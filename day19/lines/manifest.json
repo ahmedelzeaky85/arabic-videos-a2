@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ar-a2-day19-s01",
+   "en": "تَقَدَّمْتُ لِوَظِيفَةٍ فِي شَرِكَةٍ كَبِيرَةٍ الشَّهْرَ المَاضِيَ.",
+   "ar": "I applied for a job at a large company last month.",
+   "bytes": 34221
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ar-a2-day19-s02",
+   "en": "طَلَبُوا سِيرَةً ذَاتِيَّةً وَخِبْرَةً لَا تَقِلُّ عَنْ ثَلَاثِ سَنَوَاتٍ.",
+   "ar": "They asked for a CV and at least three years of experience.",
+   "bytes": 35181
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ar-a2-day19-s03",
+   "en": "عَمِلْتُ سَنَتَيْنِ فِي التَّسْوِيقِ وَسَنَةً فِي خِدْمَةِ العُمَلَاءِ.",
+   "ar": "I worked two years in marketing and one year in customer service.",
+   "bytes": 36525
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ar-a2-day19-s04",
+   "en": "فِي المُقَابَلَةِ سَأَلُونِي عَنْ أَصْعَبِ مَوْقِفٍ وَاجَهْتُهُ.",
+   "ar": "In the interview they asked me about the hardest situation I had faced.",
+   "bytes": 35181
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ar-a2-day19-s05",
+   "en": "حَكَيْتُ لَهُمْ عَنْ مُشْكِلَةٍ حَلَلْتُهَا مَعَ الفَرِيقِ فِي أُسْبُوعٍ.",
+   "ar": "I told them about a problem I solved with the team in a week.",
+   "bytes": 39021
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ar-a2-day19-s06",
+   "en": "سَأَلُونِي لِمَاذَا أُرِيدُ تَرْكَ عَمَلِي الحَالِيِّ.",
+   "ar": "They asked me why I want to leave my current job.",
+   "bytes": 27885
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ar-a2-day19-s07",
+   "en": "قُلْتُ إِنَّنِي أَبْحَثُ عَنْ تَحَدٍّ أَكْبَرَ وَفُرْصَةٍ لِلتَّعَلُّمِ.",
+   "ar": "I said I am looking for a bigger challenge and a chance to learn.",
+   "bytes": 30765
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ar-a2-day19-s08",
+   "en": "قَالُوا إِنَّهُمْ سَيُبَلِّغُونَنِي بِالنَّتِيجَةِ خِلَالَ أُسْبُوعٍ.",
+   "ar": "They said they would let me know the result within a week.",
+   "bytes": 29805
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ar-a2-day19-s09",
+   "en": "بَعْدَ خَمْسَةِ أَيَّامٍ وَصَلَتْنِي رِسَالَةٌ بِقُبُولِي.",
+   "ar": "After five days I received a message that I had been accepted.",
+   "bytes": 31725
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ar-a2-day19-s10",
+   "en": "بَدَأْتُ العَمَلَ الجَدِيدَ وَأَنَا أَتَعَلَّمُ شَيْئًا كُلَّ يَوْمٍ.",
+   "ar": "I started the new job and I learn something every day.",
+   "bytes": 39981
+  }
+ ]
+}

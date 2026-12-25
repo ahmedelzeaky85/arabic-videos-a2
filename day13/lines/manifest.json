@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ar-a2-day13-s01",
+   "en": "دَرَسْتُ العَرَبِيَّةَ فِي الجَامِعَةِ سَنَتَيْنِ ثُمَّ تَوَقَّفْتُ.",
+   "ar": "I studied Arabic at university for two years and then stopped.",
+   "bytes": 36141
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ar-a2-day13-s02",
+   "en": "بَدَأْتُ مِنْ جَدِيدٍ لِأَنَّنِي نَسِيتُ مُعْظَمَ مَا تَعَلَّمْتُ.",
+   "ar": "I started again because I had forgotten most of what I learned.",
+   "bytes": 29421
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ar-a2-day13-s03",
+   "en": "أُدَرِّسُ نَفْسِي بِنِظَامٍ: عَشْرُ جُمَلٍ كُلَّ يَوْمٍ.",
+   "ar": "I teach myself systematically: ten sentences every day.",
+   "bytes": 34605
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ar-a2-day13-s04",
+   "en": "أُسَجِّلُ صَوْتِي ثُمَّ أَسْتَمِعُ إِلَيْهِ لِأُصَحِّحَ النُّطْقَ.",
+   "ar": "I record my voice and then listen to it to correct my pronunciation.",
+   "bytes": 42669
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ar-a2-day13-s05",
+   "en": "لَمْ أَفْهَمِ القَاعِدَةَ فِي البِدَايَةِ، فَسَأَلْتُ المُعَلِّمَ.",
+   "ar": "I did not understand the rule at first, so I asked the teacher.",
+   "bytes": 32109
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ar-a2-day13-s06",
+   "en": "شَرَحَهَا لِي مَرَّتَيْنِ حَتَّى فَهِمْتُهَا.",
+   "ar": "He explained it to me twice until I understood it.",
+   "bytes": 27501
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ar-a2-day13-s07",
+   "en": "أَكْتُبُ الكَلِمَاتَ الجَدِيدَةَ فِي دَفْتَرٍ صَغِيرٍ أَحْمِلُهُ مَعِي.",
+   "ar": "I write the new words in a small notebook I carry with me.",
+   "bytes": 39405
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ar-a2-day13-s08",
+   "en": "كُلَّمَا أَخْطَأْتُ كَتَبْتُ الخَطَأَ وَصَحَّحْتُهُ فِي اليَوْمِ التَّالِي.",
+   "ar": "Whenever I make a mistake I write it down and correct it the next day.",
+   "bytes": 36525
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ar-a2-day13-s09",
+   "en": "بَعْدَ ثَلَاثَةِ أَشْهُرٍ صِرْتُ أَتَكَلَّمُ بِثِقَةٍ أَكْبَرَ.",
+   "ar": "After three months I began to speak with more confidence.",
+   "bytes": 35949
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ar-a2-day13-s10",
+   "en": "التَّعَلُّمُ يَحْتَاجُ صَبْرًا أَكْثَرَ مِنْهُ إِلَى مَوْهِبَةٍ.",
+   "ar": "Learning needs patience more than it needs talent.",
+   "bytes": 34029
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ar-a2-day28-s01",
+   "en": "خُطَّتِي لِهَذِهِ السَّنَةِ أَنْ أُتْقِنَ العَرَبِيَّةَ.",
+   "ar": "My plan for this year is to master Arabic.",
+   "bytes": 35181
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ar-a2-day28-s02",
+   "en": "أُرِيدُ أَنْ أَحْصُلَ عَلَى شَهَادَةٍ مُعْتَرَفٍ بِهَا.",
+   "ar": "I want to obtain a recognised certificate.",
+   "bytes": 32301
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ar-a2-day28-s03",
+   "en": "بَعْدَ ذَلِكَ سَأُقَدِّمُ لِوَظِيفَةٍ تَحْتَاجُ اللُّغَةَ.",
+   "ar": "After that I will apply for a job that needs the language.",
+   "bytes": 32685
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ar-a2-day28-s04",
+   "en": "أَتَمَنَّى أَنْ أَفْتَحَ مَشْرُوعًا صَغِيرًا خَاصًّا بِي.",
+   "ar": "I hope to open a small business of my own.",
+   "bytes": 30381
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ar-a2-day28-s05",
+   "en": "لَنْ يَكُونَ الأَمْرُ سَهْلًا، وَلَكِنَّنِي سَأُحَاوِلُ.",
+   "ar": "It will not be easy, but I will try.",
+   "bytes": 31341
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ar-a2-day28-s06",
+   "en": "أُوَفِّرُ بَعْضَ المَالِ كُلَّ شَهْرٍ لِهَذَا الهَدَفِ.",
+   "ar": "I save some money every month for this goal.",
+   "bytes": 29421
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ar-a2-day28-s07",
+   "en": "إِذَا نَجَحْتُ سَأُسَافِرُ لِأُكْمِلَ الدِّرَاسَةَ.",
+   "ar": "If I succeed I will travel to continue my studies.",
+   "bytes": 33069
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ar-a2-day28-s08",
+   "en": "أَعْرِفُ أَنَّ الطَّرِيقَ طَوِيلٌ وَلَكِنَّنِي لَنْ أَتَوَقَّفَ.",
+   "ar": "I know the road is long but I will not stop.",
+   "bytes": 37485
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ar-a2-day28-s09",
+   "en": "أَكْتُبُ هَدَفِي فِي دَفْتَرٍ وَأُرَاجِعُهُ كُلَّ شَهْرٍ.",
+   "ar": "I write my goal in a notebook and review it every month.",
+   "bytes": 36525
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ar-a2-day28-s10",
+   "en": "الطُّمُوحُ بِدُونِ عَمَلٍ حُلْمٌ، وَالعَمَلُ بِدُونِ خُطَّةٍ تَعَبٌ.",
+   "ar": "Ambition without work is a dream, and work without a plan is exhaustion.",
+   "bytes": 41901
+  }
+ ]
+}

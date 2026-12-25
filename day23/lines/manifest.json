@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ar-a2-day23-s01",
+   "en": "أَسْتَخْدِمُ الإِنْتَرْنَتَ ثَلَاثَ سَاعَاتٍ يَوْمِيًّا تَقْرِيبًا.",
+   "ar": "I use the internet about three hours a day.",
+   "bytes": 29805
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ar-a2-day23-s02",
+   "en": "كَلِمَةُ المُرُورِ القَدِيمَةُ كَانَتْ سَهْلَةً، فَغَيَّرْتُهَا.",
+   "ar": "My old password was easy, so I changed it.",
+   "bytes": 33069
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ar-a2-day23-s03",
+   "en": "لَا أُشَارِكُ مَوْقِعِي مَعَ التَّطْبِيقَاتِ إِلَّا عِنْدَ الحَاجَةِ.",
+   "ar": "I do not share my location with apps except when needed.",
+   "bytes": 33645
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ar-a2-day23-s04",
+   "en": "وَصَلَتْنِي رِسَالَةٌ مُشْبُوهَةٌ فَلَمْ أَفْتَحِ الرَّابِطَ.",
+   "ar": "I received a suspicious message so I did not open the link.",
+   "bytes": 35181
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ar-a2-day23-s05",
+   "en": "حَذَفْتُ التَّطْبِيقَ لِأَنَّهُ يَطْلُبُ أَكْثَرَ مِمَّا يَحْتَاجُ.",
+   "ar": "I deleted the app because it asks for more than it needs.",
+   "bytes": 35949
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ar-a2-day23-s06",
+   "en": "أُشَغِّلُ التَّحَقُّقَ بِخُطْوَتَيْنِ فِي كُلِّ حِسَابٍ مُهِمٍّ.",
+   "ar": "I turn on two-step verification on every important account.",
+   "bytes": 36141
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ar-a2-day23-s07",
+   "en": "نُسْخَةٌ احْتِيَاطِيَّةٌ لِلصُّوَرِ تَحْمِينِي مِنْ فَقْدِهَا.",
+   "ar": "A backup of the photos protects me from losing them.",
+   "bytes": 37485
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ar-a2-day23-s08",
+   "en": "الشَّبَكَةُ السَّرِيعَةُ لَا تَعْنِي الأَمَانَ.",
+   "ar": "A fast network does not mean safety.",
+   "bytes": 25965
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ar-a2-day23-s09",
+   "en": "أَقْرَأُ الشُّرُوطَ قَبْلَ أَنْ أُوَافِقَ عَلَى أَيِّ شَيْءٍ.",
+   "ar": "I read the terms before agreeing to anything.",
+   "bytes": 33261
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ar-a2-day23-s10",
+   "en": "الخُصُوصِيَّةُ حَقٌّ لَا رَفَاهِيَةٌ.",
+   "ar": "Privacy is a right, not a luxury.",
+   "bytes": 28845
+  }
+ ]
+}

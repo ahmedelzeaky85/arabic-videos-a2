@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 12,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ar-a2-day12-s01",
+   "en": "الطَّرِيقُ إِلَى العَمَلِ يَأْخُذُ سَاعَةً فِي الصَّبَاحِ.",
+   "ar": "The road to work takes an hour in the morning.",
+   "bytes": 33645
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ar-a2-day12-s02",
+   "en": "الِازْدِحَامُ يَزْدَادُ بَعْدَ السَّابِعَةِ صَبَاحًا.",
+   "ar": "The traffic increases after seven in the morning.",
+   "bytes": 32301
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ar-a2-day12-s03",
+   "en": "تَأَخَّرْتُ اليَوْمَ لِأَنَّ المَتْرُو تَوَقَّفَ عَشْرَ دَقَائِقَ.",
+   "ar": "I was late today because the metro stopped for ten minutes.",
+   "bytes": 31341
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ar-a2-day12-s04",
+   "en": "أُفَضِّلُ المَتْرُو عَلَى السَّيَّارَةِ فِي سَاعَاتِ الذُّرْوَةِ.",
+   "ar": "I prefer the metro to the car at peak hours.",
+   "bytes": 33069
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ar-a2-day12-s05",
+   "en": "الأُتُوبِيسُ مُزْدَحِمٌ وَلَكِنَّهُ أَرْخَصُ.",
+   "ar": "The bus is crowded but it is cheaper.",
+   "bytes": 31341
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ar-a2-day12-s06",
+   "en": "سَيَبْدَأُ مَشْرُوعٌ جَدِيدٌ لِتَوْسِيعِ الطَّرِيقِ الشَّهْرَ القَادِمَ.",
+   "ar": "A new project to widen the road will start next month.",
+   "bytes": 38061
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ar-a2-day12-s07",
+   "en": "لِأَنَّ الطَّرِيقَ مُغْلَقٌ، سَأَسْلُكُ طَرِيقًا آخَرَ.",
+   "ar": "Because the road is closed, I will take another route.",
+   "bytes": 33645
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ar-a2-day12-s08",
+   "en": "كَانَ الِازْدِحَامُ أَشَدَّ مِنْ أَمْسِ.",
+   "ar": "The traffic was worse than yesterday.",
+   "bytes": 24621
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ar-a2-day12-s09",
+   "en": "نَصِلُ إِلَى المَحَطَّةِ فِي نِصْفِ سَاعَةٍ إِذَا لَمْ يَكُنْ زَحَامٌ.",
+   "ar": "We arrive at the station in half an hour if there is no traffic.",
+   "bytes": 36525
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ar-a2-day12-s10",
+   "en": "أَحْيَانًا أَمْشِي إِلَى العَمَلِ لِأَنَّ المَشْيَ أَسْرَعُ مِنَ الِانْتِظَارِ.",
+   "ar": "Sometimes I walk to work because walking is faster than waiting.",
+   "bytes": 38061
+  }
+ ]
+}

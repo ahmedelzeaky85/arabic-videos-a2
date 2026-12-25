@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ar-a2-day16-s01",
+   "en": "لَمْ يَصِلْ رَاتِبِي هَذَا الشَّهْرَ فِي الوَقْتِ المُعْتَادِ.",
+   "ar": "My salary did not arrive this month at the usual time.",
+   "bytes": 26925
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ar-a2-day16-s02",
+   "en": "ذَهَبْتُ إِلَى البَنْكِ وَسَأَلْتُ عَنِ الحِسَابِ.",
+   "ar": "I went to the bank and asked about the account.",
+   "bytes": 28845
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ar-a2-day16-s03",
+   "en": "قَالَ المُوَظَّفُ إِنَّ هُنَاكَ مُشْكِلَةً فِي بَيَانَاتِ الحِسَابِ.",
+   "ar": "The clerk said there was a problem with the account details.",
+   "bytes": 34605
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ar-a2-day16-s04",
+   "en": "طَلَبَ مِنِّي صُورَةً مِنَ البِطَاقَةِ وَرَقَمَ الهَاتِفِ.",
+   "ar": "He asked me for a copy of the card and the phone number.",
+   "bytes": 34221
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ar-a2-day16-s05",
+   "en": "اِنْتَظَرْتُ أَرْبَعِينَ دَقِيقَةً حَتَّى صَحَّحُوا الخَطَأَ.",
+   "ar": "I waited forty minutes until they corrected the error.",
+   "bytes": 30189
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ar-a2-day16-s06",
+   "en": "اِكْتَشَفْتُ أَنَّ رُسُومًا جَدِيدَةً خُصِمَتْ مِنَ الحِسَابِ.",
+   "ar": "I discovered that new fees had been deducted from the account.",
+   "bytes": 35181
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ar-a2-day16-s07",
+   "en": "طَلَبْتُ كَشْفَ الحِسَابِ لِأَرَى كُلَّ العَمَلِيَّاتِ.",
+   "ar": "I asked for a statement to see all the transactions.",
+   "bytes": 29805
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ar-a2-day16-s08",
+   "en": "وَجَدْتُ خَطَأً آخَرَ وَصَحَّحْتُهُ فِي نَفْسِ اليَوْمِ.",
+   "ar": "I found another error and corrected it the same day.",
+   "bytes": 30765
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ar-a2-day16-s09",
+   "en": "صَارَ لَدَيَّ عَادَةٌ: أُرَاجِعُ الحِسَابَ كُلَّ أُسْبُوعٍ.",
+   "ar": "I developed a habit: I check the account every week.",
+   "bytes": 32301
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ar-a2-day16-s10",
+   "en": "المَالُ يَحْتَاجُ مُرَاجَعَةً لَا ثِقَةً عَمْيَاءَ.",
+   "ar": "Money needs review, not blind trust.",
+   "bytes": 32685
+  }
+ ]
+}

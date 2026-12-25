@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ar-a2-day27-s01",
+   "en": "كُنْتُ أَلْعَبُ فِي الشَّارِعِ مَعَ أَوْلَادِ الحَيِّ.",
+   "ar": "I used to play in the street with the neighbourhood children.",
+   "bytes": 26541
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ar-a2-day27-s02",
+   "en": "لَمْ يَكُنْ عِنْدَنَا هَوَاتِفُ، فَكُنَّا نَلْتَقِي كُلَّ مَسَاءٍ.",
+   "ar": "We did not have phones, so we used to meet every evening.",
+   "bytes": 41325
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ar-a2-day27-s03",
+   "en": "كَانَتْ جَدَّتِي تَحْكِي لَنَا حِكَايَاتٍ قَبْلَ النَّوْمِ.",
+   "ar": "My grandmother used to tell us stories before sleep.",
+   "bytes": 33261
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ar-a2-day27-s04",
+   "en": "فِي الصَّيْفِ كُنَّا نَذْهَبُ إِلَى بَيْتِ الجَدِّ فِي الرِّيفِ.",
+   "ar": "In summer we used to go to grandfather's house in the countryside.",
+   "bytes": 33069
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ar-a2-day27-s05",
+   "en": "كُنْتُ أَخَافُ مِنَ البَحْرِ ثُمَّ تَعَلَّمْتُ السِّبَاحَةَ.",
+   "ar": "I was afraid of the sea and then I learned to swim.",
+   "bytes": 34029
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ar-a2-day27-s06",
+   "en": "أَوَّلُ دَرَّاجَةٍ لِي كَانَتْ هَدِيَّةً مِنْ أَبِي.",
+   "ar": "My first bicycle was a gift from my father.",
+   "bytes": 31341
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ar-a2-day27-s07",
+   "en": "كُنَّا نَتَشَاجَرُ عَلَى أَشْيَاءَ صَغِيرَةٍ وَنَصْطَلِحُ فِي نَفْسِ اليَوْمِ.",
+   "ar": "We used to argue over small things and make up the same day.",
+   "bytes": 42669
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ar-a2-day27-s08",
+   "en": "أَتَذَكَّرُ رَائِحَةَ الخُبْزِ فِي الصَّبَاحِ.",
+   "ar": "I remember the smell of bread in the morning.",
+   "bytes": 28269
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ar-a2-day27-s09",
+   "en": "تِلْكَ الأَيَّامُ كَانَتْ بَسِيطَةً وَلَكِنَّهَا كَانَتْ سَعِيدَةً.",
+   "ar": "Those days were simple but they were happy.",
+   "bytes": 40749
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ar-a2-day27-s10",
+   "en": "كُلَّمَا رَجَعْتُ إِلَى الحَيِّ أَشْتَمُّ رَائِحَةَ الطُّفُولَةِ.",
+   "ar": "Whenever I return to the neighbourhood I smell childhood.",
+   "bytes": 40941
+  }
+ ]
+}
